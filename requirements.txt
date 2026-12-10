@@ -1,5 +1,5 @@
 -i https://pypi.org/simple
-certifi==2024.7.4; python_version >= '3.6'
+certifi==2026.10.18; python_version >= '3.6'
 charset-normalizer==3.3.2; python_full_version >= '3.7.0'
 idna==3.7; python_version >= '3.5'
 requests==2.32.3; python_version >= '3.8'
